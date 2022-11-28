@@ -1,0 +1,1 @@
+In this wiki, i'll be writing my understanding for compound and will take this as a personal note.
